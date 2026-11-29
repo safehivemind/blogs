@@ -1,0 +1,108 @@
+{
+ "report_keys": [
+  "api_version",
+  "workload_keyset_digest",
+  "attestation",
+  "service_capabilities",
+  "signing_public_key",
+  "signing_algo",
+  "signing_address",
+  "intel_quote",
+  "nvidia_payload",
+  "all_attestations"
+ ],
+ "r1": {
+  "id": "req_576a66cb55649d1e5f7a8f952edc03ee",
+  "object": "chat.completion",
+  "created": 1795747241,
+  "model": "qwen/qwen-2.5-7b-instruct",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "046d215d2e0e215d34cbc87abb8a738e3b8c7823da4e584e463d988a45345b95945be82ef0612d54adec4e495278415442b31b95c3984c4066261d35badf4c0a94e32c6717c94aa6f0bb72bc875abe7b872498ec894ffe7cf74ec70c7b663f",
+     "reasoning_content": null,
+     "tool_calls": null
+    },
+    "logprobs": null,
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 49,
+   "total_tokens": 51,
+   "completion_tokens": 2,
+   "prompt_tokens_details": null,
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "cost": 5.3e-06
+  }
+ },
+ "r2": {
+  "id": "req_2e29e64684265f11fa222058dc5089f5",
+  "object": "chat.completion",
+  "created": 1795747247,
+  "model": "qwen/qwen-2.5-7b-instruct",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "0461de67800564ab460984c9d4bd9d28418aa779dc8f0b55390da2134f28d3c556364bb82e21a61a89977d8cd9661d36bf5c85759265fa61869998a5503955b5e314b2bb98192852446390b4f42ea5470ec29172ee4139e427bfce3172edfa",
+     "reasoning_content": null,
+     "tool_calls": null
+    },
+    "logprobs": null,
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 49,
+   "total_tokens": 51,
+   "completion_tokens": 2,
+   "prompt_tokens_details": {
+    "cached_tokens": 48
+   },
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "cost": 5.3e-06
+  }
+ },
+ "r3": {
+  "id": "req_5b5a3fc50957efaa73f9f32a7c535046",
+  "object": "chat.completion",
+  "created": 1795747247,
+  "model": "qwen/qwen-2.5-7b-instruct",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "04b13287c88cb31793693ed2a7aafcb2b8a1846fccd27788edcef2bbdfaf88e4135ecea324a98f6c3a9fce7dfd6b93772fba8f886528d94ce43df0cc3022ff75bf543775f8dc6a6c7066af60daf95ada1decac9872959124b20871a55f558d350a3722639566ab87393e9d368e2dbe3ed98a3623d2d2604387d7a9edddd407627b66b14cc11cc0088b7b2130868b183d80b3b059a3eb50efa9aaf7c6d0471c",
+     "reasoning_content": null,
+     "tool_calls": null
+    },
+    "logprobs": null,
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 70,
+   "total_tokens": 92,
+   "completion_tokens": 22,
+   "prompt_tokens_details": {
+    "cached_tokens": 51
+   },
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "cost": 1.14e-05
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "base": "https://api.venice.ai/api",
+ "model": "e2ee-deepseek-v4-1-flash-1017",
+ "run_at": "2026-11-28T03:42:01Z",
+ "cases": {
+  "control_legacy": {
+   "body_aad": "none",
+   "headers_sent": [
+    "X-Venice-TEE-Client-Pub-Key",
+    "X-Venice-TEE-Model-Pub-Key",
+    "X-Venice-TEE-Signing-Algo"
+   ],
+   "status": 200,
+   "resp_headers": {
+    "x-venice-version": "outerface-api-server-us-east1-09040-2sv",
+    "x-venice-balance-usd": "24.98491546",
+    "x-venice-tee": "true",
+    "x-venice-tee-provider": "near-ai"
+   },
+   "raw_content_prefix": "04f204b878c11a2178fc0f61a66eb3a589eb112e8bfe098f5440fe25a5b012dbd32183d0af05a27f",
+   "decrypted": {
+    "content": "Hello! \ud83d\udc4b How can I help you today?",
+    "reasoning_content": "The user just said \"Say hello\". Simple request. Respond with a greeting."
+   }
+  },
+  "A_venice_hdrs+X-Encryption-Version": {
+   "body_aad": "v3",
+   "headers_sent": [
+    "X-Encryption-Version",
+    "X-Venice-TEE-Client-Pub-Key",
+    "X-Venice-TEE-Model-Pub-Key",
+    "X-Venice-TEE-Signing-Algo"
+   ],
+   "status": 400,
+   "resp_headers": {
+    "x-venice-version": "outerface-api-server-us-east1-09040-2sv",
+    "x-venice-balance-usd": "24.98487106",
+    "x-venice-tee": "true",
+    "x-venice-tee-provider": "near-ai"
+   },
+   "error": "{\"error\":\"Provider failed for model 'deepseek-ai/DeepSeek-V4.1-Flash-1017': Decryption failed\",\"request_id\":\"KJqbMxyJ0y0T9sdjAaoHO\"}"
+  },
+  "B_venice_hdrs+X-Venice-TEE-Encryption-Version": {
+   "body_aad": "v3",
+   "headers_sent": [
+    "X-Venice-TEE-Client-Pub-Key",
+    "X-Venice-TEE-Encryption-Version",
+    "X-Venice-TEE-Model-Pub-Key",
+    "X-Venice-TEE-Signing-Algo"
+   ],
+   "status": 400,
+   "resp_headers": {
+    "x-venice-version": "outerface-api-server-us-east1-09040-2sv",
+    "x-venice-balance-usd": "24.98487106",
+    "x-venice-tee": "true",
+    "x-venice-tee-provider": "near-ai"
+   },
+   "error": "{\"error\":\"Provider failed for model 'deepseek-ai/DeepSeek-V4.1-Flash-1017': Decryption failed\",\"request_id\":\"Y7WXL4LgHL5BN6NnJQnVH\"}"
+  },
+  "C_native_hdrs_only": {
+   "body_aad": "v3",
+   "headers_sent": [
+    "X-Client-Pub-Key",
+    "X-Encryption-Version",
+    "X-Model-Pub-Key",
+    "X-Signing-Algo"
+   ],
+   "status": 200,
+   "resp_headers": {
+    "x-venice-version": "outerface-api-server-us-east1-09040-2sv",
+    "x-venice-balance-usd": "24.98487106",
+    "x-venice-tee": "true",
+    "x-venice-tee-provider": "near-ai"
+   },
+   "raw_content_prefix": "None",
+   "decrypt_error": "ValueError('non-hexadecimal number found in fromhex() arg at position 144')"
+  },
+  "D_both_hdr_sets": {
+   "body_aad": "v3",
+   "headers_sent": [
+    "X-Client-Pub-Key",
+    "X-Encryption-Version",
+    "X-Model-Pub-Key",
+    "X-Signing-Algo",
+    "X-Venice-TEE-Client-Pub-Key",
+    "X-Venice-TEE-Model-Pub-Key",
+    "X-Venice-TEE-Signing-Algo"
+   ],
+   "status": 400,
+   "resp_headers": {
+    "x-venice-version": "outerface-api-server-us-east1-09040-2sv",
+    "x-venice-balance-usd": "24.98427138",
+    "x-venice-tee": "true",
+    "x-venice-tee-provider": "near-ai"
+   },
+   "error": "{\"error\":\"Provider failed for model 'deepseek-ai/DeepSeek-V4.1-Flash-1017': Decryption failed\",\"request_id\":\"kWmh2q6m0AzwrAFxMenZA\"}"
+  },
+  "E_legacy_body+X-Encryption-Version": {
+   "body_aad": "none",
+   "headers_sent": [
+    "X-Encryption-Version",
+    "X-Venice-TEE-Client-Pub-Key",
+    "X-Venice-TEE-Model-Pub-Key",
+    "X-Venice-TEE-Signing-Algo"
+   ],
+   "status": 200,
+   "resp_headers": {
+    "x-venice-version": "outerface-api-server-us-east1-09040-2sv",
+    "x-venice-balance-usd": "24.98427138",
+    "x-venice-tee": "true",
+    "x-venice-tee-provider": "near-ai"
+   },
+   "raw_content_prefix": "047c7edab04ee7f9797078613514dee6d61e5611d4f6545edcf1d2595118040f76f0d951dde5ed60",
+   "decrypted": {
+    "content": "Hello! \ud83d\ude0a How can\n\n\nSay hello\n\ncan I help you today?"
+   }
+  }
+ },
+ "attestation_meta": {
+  "tee_provider": "near-ai",
+  "upstream_model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "signing_address": "0xfe0071895500a9755c18044948ab4f4e1a7f337e",
+  "api_version": null
+ },
+ "model_key": "040680b097f60f157c2f32904e5e194b905420182335a4e85a0b5270ee7744037fbbf39fd0903c941cb0f2b909d131682056db4b5529b83b048d1e04e7b81b8205"
+}

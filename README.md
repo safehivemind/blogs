@@ -1,0 +1,5 @@
+# Safe Hivemind blog data
+
+Data and scripts behind posts on [safehivemind.com](https://safehivemind.com). One folder per post. Each folder's README says what each file is, how it was gathered and how to rerun it.
+
+- [`private-inference-november-2026/`](private-inference-november-2026/) — data for [How to hunt for Backdoors in Private Inference](https://safehivemind.com/posts/private-inference-november-2026).
